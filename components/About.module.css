@@ -1,0 +1,157 @@
+.section {
+  background: var(--white);
+  padding: 88px 5%;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4.5rem;
+  align-items: center;
+}
+
+/* Dark panel */
+.panel {
+  position: relative;
+  border-radius: var(--rlg);
+  background: var(--forest);
+  padding: 2.25rem;
+  overflow: hidden;
+}
+
+.panel::before {
+  content: '';
+  position: absolute;
+  top: -70px;
+  right: -70px;
+  width: 260px;
+  height: 260px;
+  border-radius: 50%;
+  background: rgba(92, 230, 92, 0.06);
+  pointer-events: none;
+}
+
+.statGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.9rem;
+  margin-bottom: 1rem;
+}
+
+.statBox {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: var(--r);
+  padding: 1.25rem;
+}
+
+.statNum {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: var(--fern);
+  line-height: 1;
+  margin-bottom: 0.28rem;
+  letter-spacing: -1px;
+}
+
+.statLbl {
+  font-size: 0.74rem;
+  color: rgba(255, 255, 255, 0.38);
+  line-height: 1.4;
+}
+
+.qCard {
+  background: rgba(92, 230, 92, 0.08);
+  border: 1px solid rgba(92, 230, 92, 0.17);
+  border-radius: var(--r);
+  padding: 1.4rem;
+  position: relative;
+  z-index: 1;
+}
+
+.qMark {
+  font-size: 2.4rem;
+  line-height: 0.75;
+  color: rgba(92, 230, 92, 0.45);
+  display: block;
+  margin-bottom: 0.55rem;
+  font-style: italic;
+  font-weight: 700;
+}
+
+.qCard p {
+  font-size: 0.87rem;
+  color: rgba(255, 255, 255, 0.7);
+  line-height: 1.72;
+  font-style: italic;
+}
+
+.qSig {
+  margin-top: 0.9rem;
+  font-size: 0.7rem;
+  color: rgba(255, 255, 255, 0.28);
+  display: block;
+}
+
+/* Text side */
+.heading em {
+  font-style: italic;
+  color: var(--pine);
+}
+
+.pillars {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+  margin-top: 2.3rem;
+}
+
+.pillar {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+  padding: 1.1rem;
+  border-radius: var(--r);
+  border: 1px solid transparent;
+  transition: background 0.22s, border-color 0.22s;
+  cursor: default;
+}
+
+.pillar:hover {
+  background: var(--mist);
+  border-color: var(--sage);
+}
+
+.picoIcon {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  flex-shrink: 0;
+  background: var(--mist);
+  border: 1px solid var(--sage);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.22s;
+}
+
+.pillar:hover .picoIcon {
+  background: var(--sage);
+}
+
+.pillar h4 {
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: var(--ink);
+  margin-bottom: 0.22rem;
+}
+
+.pillar p {
+  font-size: 0.84rem;
+  color: var(--muted);
+  line-height: 1.65;
+}
+
+@media (max-width: 860px) {
+  .grid { grid-template-columns: 1fr; gap: 2.5rem; }
+}
