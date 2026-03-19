@@ -1,0 +1,115 @@
+.section {
+  background: var(--cream);
+  padding: 88px 5%;
+}
+
+.top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 1.5rem;
+  margin-bottom: 3.2rem;
+  flex-wrap: wrap;
+}
+
+.heading em {
+  font-style: italic;
+  color: var(--pine);
+}
+
+/* 4 columns on desktop */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.2rem;
+}
+
+.card {
+  background: var(--white);
+  border-radius: var(--r);
+  border: 1px solid var(--border);
+  overflow: hidden;
+  transition: transform 0.28s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.28s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 20px 40px rgba(15, 77, 15, 0.09);
+}
+
+.imgWrap {
+  height: 160px;
+  overflow: hidden;
+  background: var(--mist);
+  position: relative;
+}
+
+.img {
+  transition: transform 0.55s ease !important;
+}
+
+.card:hover .img {
+  transform: scale(1.05) !important;
+}
+
+.body {
+  padding: 1.1rem 1.2rem 1.3rem;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 0.7rem;
+}
+
+.ico {
+  width: 36px;
+  height: 36px;
+  border-radius: 9px;
+  background: var(--mist);
+  border: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.tag {
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.9px;
+  text-transform: uppercase;
+  color: var(--pine);
+  background: var(--mist);
+  padding: 0.2rem 0.6rem;
+  border-radius: 100px;
+  border: 1px solid var(--sage);
+}
+
+.card h3 {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--ink);
+  margin-bottom: 0.4rem;
+  letter-spacing: -0.1px;
+}
+
+.card p {
+  font-size: 0.82rem;
+  color: var(--muted);
+  line-height: 1.68;
+}
+
+/* 2 columns on tablet and mobile */
+@media (max-width: 860px) {
+  .grid { grid-template-columns: repeat(2, 1fr); }
+  .top .btn-cta { display: none; }
+}
+
+/* still 2 columns on small mobile */
+@media (max-width: 480px) {
+  .grid { grid-template-columns: repeat(2, 1fr); gap: 0.8rem; }
+  .imgWrap { height: 120px; }
+  .body { padding: 0.9rem 0.9rem 1rem; }
+}
